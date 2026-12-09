@@ -411,6 +411,217 @@ h3 {
 }
 
 /* =========================================================
+   MURABBIYLAR VA JADVAL (jadval.html) — 3-o'quvchi
+   ========================================================= */
+
+/* Sahifa sarlavhasi h1, lekin H2 o'lchamida (Figma bo'yicha) */
+.sahifa-sarlavha {
+  font-size: 36px;
+}
+
+/* Ketma-ket bo'limlar orasini qisqartirish */
+.bolim-yaqin {
+  padding-top: 0;
+}
+
+/* Sticky header anchor'ni yopib qo'ymasligi uchun */
+#yozilish {
+  scroll-margin-top: 96px;
+}
+
+/* Murabbiylar */
+.trainers-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.trainer-card {
+  background: var(--oq);
+  border: 1px solid var(--chegara);
+  border-radius: var(--radius);
+  overflow: hidden;
+  transition: box-shadow 0.2s, transform 0.2s;
+}
+
+.trainer-card:hover {
+  box-shadow: 0 12px 32px rgba(20, 22, 28, 0.08);
+  transform: translateY(-4px);
+}
+
+.trainer-photo {
+  height: 240px;
+  border-radius: 0;
+  border-width: 0 0 2px 0;
+}
+
+.trainer-info {
+  padding: 16px 20px 20px;
+}
+
+.trainer-info h3 {
+  font-size: 18px;
+  margin-bottom: 4px;
+}
+
+.trainer-info p {
+  font-size: 14px;
+  color: var(--kulrang);
+}
+
+/* Jadval */
+.table-wrap {
+  border: 1px solid var(--chegara);
+  border-radius: var(--radius);
+  overflow-x: auto;
+}
+
+.schedule-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: 15px;
+}
+
+.schedule-table thead {
+  background: var(--och);
+}
+
+.schedule-table th,
+.schedule-table td {
+  padding: 14px 20px;
+  border-bottom: 1px solid var(--chegara);
+  white-space: nowrap;
+}
+
+.schedule-table th {
+  font-weight: 600;
+}
+
+.schedule-table td {
+  color: var(--kulrang);
+}
+
+.schedule-table td:first-child {
+  font-weight: 600;
+  color: var(--matn);
+}
+
+.schedule-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.schedule-table tbody tr:hover {
+  background: var(--och);
+}
+
+/* Sinov darsiga yozilish va manzil */
+.contact-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 24px;
+  align-items: stretch;
+}
+
+.card-box {
+  background: var(--oq);
+  border: 1px solid var(--chegara);
+  border-radius: var(--radius);
+  padding: 32px;
+}
+
+.box-title {
+  font-size: 24px;
+  margin-bottom: 4px;
+}
+
+.box-subtitle {
+  font-size: 15px;
+  color: var(--kulrang);
+  margin-bottom: 24px;
+}
+
+.trial-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.form-group label {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid var(--chegara);
+  border-radius: var(--radius-sm);
+  font-family: inherit;
+  font-size: 15px;
+  color: var(--matn);
+  outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.form-group input:focus {
+  border-color: var(--asosiy);
+  box-shadow: 0 0 0 3px rgba(242, 84, 24, 0.15);
+}
+
+.btn-submit {
+  align-self: flex-start;
+  margin-top: 8px;
+}
+
+.form-status {
+  font-size: 14px;
+  font-weight: 600;
+  color: #15803D;
+  min-height: 20px;
+}
+
+/* Manzil qutisi — och shaftoli fon */
+.address-box {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 24px;
+  background: var(--och);
+  border-color: var(--och);
+}
+
+.address-item {
+  margin-top: 16px;
+}
+
+.address-label {
+  display: block;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--asosiy);
+}
+
+.address-item p {
+  font-size: 16px;
+}
+
+.address-item a:hover {
+  color: var(--asosiy);
+}
+
+.map-placeholder {
+  height: 160px;
+  background: var(--oq);
+}
+
+/* =========================================================
    MOBIL (telefon va planshet)
    ========================================================= */
 @media (max-width: 900px) {
@@ -428,6 +639,8 @@ h3 {
 
   .hero .konteyner,
   .kartochkalar,
+  .trainers-grid,
+  .contact-grid,
   .statistika .konteyner,
   .footer-qatorlar {
     grid-template-columns: 1fr;
@@ -445,6 +658,11 @@ h3 {
 }
 
 @media (max-width: 760px) {
+  /* Telefonda header baland — ekranga yopishib turmasin */
+  .header {
+    position: static;
+  }
+
   .header .konteyner {
     flex-wrap: wrap;
     padding-top: 12px;
@@ -473,5 +691,13 @@ h3 {
 
   h1 {
     font-size: 34px;
+  }
+
+  .sahifa-sarlavha {
+    font-size: 28px;
+  }
+
+  .card-box {
+    padding: 24px;
   }
 }

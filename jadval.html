@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Murabbiylar va jadval — Burgut Fitnes</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- 1. HEADER -->
+  <header class="header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">
+        <span class="logo-dot" aria-hidden="true"></span>
+        <span>Burgut Fitnes</span>
+      </a>
+
+      <nav class="nav" aria-label="Asosiy menyu">
+        <a href="index.html" class="nav-link">Bosh sahifa</a>
+        <a href="narxlar.html" class="nav-link">Abonementlar</a>
+        <a href="jadval.html" class="nav-link active">Murabbiylar va jadval</a>
+        <a href="#sinov" class="btn-primary">Bepul sinov darsi</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- 2. MURABBIYLARIMIZ -->
+    <section class="section">
+      <div class="container">
+        <h1 class="section-title">Murabbiylarimiz</h1>
+        <p class="section-subtitle">Har bir yo'nalishning o'z ustasi bor</p>
+
+        <div class="trainers-grid">
+          <article class="trainer-card">
+            <div class="trainer-photo">
+              <span>RASM<br>murabbiy rasmi</span>
+            </div>
+            <div class="trainer-info">
+              <h2>Jasur Karimov</h2>
+              <p>Kuch mashqlari • 7 yillik tajriba</p>
+            </div>
+          </article>
+
+          <article class="trainer-card">
+            <div class="trainer-photo">
+              <span>RASM<br>murabbiy rasmi</span>
+            </div>
+            <div class="trainer-info">
+              <h2>Dilnoza Rahimova</h2>
+              <p>Fitnes va yoga • 5 yillik tajriba</p>
+            </div>
+          </article>
+
+          <article class="trainer-card">
+            <div class="trainer-photo">
+              <span>RASM<br>murabbiy rasmi</span>
+            </div>
+            <div class="trainer-info">
+              <h2>Sardor Aliyev</h2>
+              <p>Boks • sport ustasi</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. GURUH MASHG'ULOTLARI JADVALI -->
+    <section class="section">
+      <div class="container">
+        <h2 class="section-title">Guruh mashg'ulotlari jadvali</h2>
+        <p class="section-subtitle">Dushanba–shanba — abonement bilan bepul</p>
+
+        <div class="table-wrap">
+          <table class="schedule-table">
+            <thead>
+              <tr>
+                <th>Kun</th>
+                <th>08:00</th>
+                <th>18:30</th>
+                <th>20:00</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Dushanba</td>
+                <td>Yoga</td>
+                <td>Boks</td>
+                <td>Trenajerlar</td>
+              </tr>
+              <tr>
+                <td>Seshanba</td>
+                <td>Funksional</td>
+                <td>Yoga</td>
+                <td>Boks</td>
+              </tr>
+              <tr>
+                <td>Chorshanba</td>
+                <td>Yoga</td>
+                <td>Boks</td>
+                <td>Trenajerlar</td>
+              </tr>
+              <tr>
+                <td>Payshanba</td>
+                <td>Funksional</td>
+                <td>Yoga</td>
+                <td>Boks</td>
+              </tr>
+              <tr>
+                <td>Juma</td>
+                <td>Yoga</td>
+                <td>Funksional</td>
+                <td>Boks</td>
+              </tr>
+              <tr>
+                <td>Shanba</td>
+                <td>—</td>
+                <td>Boks</td>
+                <td>Yoga</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. SINOV DARSIGA YOZILISH VA MANZIL -->
+    <section class="section section-last" id="sinov">
+      <div class="container contact-grid">
+        <div class="card-box">
+          <h2 class="box-title">Sinov darsiga yozilish</h2>
+          <p class="box-subtitle">Menejer 1 soat ichida qo'ng'iroq qiladi</p>
+
+          <form class="trial-form" id="trialForm">
+            <div class="form-group">
+              <label for="name">Ismingiz</label>
+              <input id="name" name="name" type="text" placeholder="Masalan: Aziz" required>
+            </div>
+
+            <div class="form-group">
+              <label for="phone">Telefon</label>
+              <input id="phone" name="phone" type="tel" placeholder="+998 90 123 45 67" required>
+            </div>
+
+            <div class="form-group">
+              <label for="direction">Yo'nalish</label>
+              <input id="direction" name="direction" type="text" placeholder="Fitnes / Boks / Yoga">
+            </div>
+
+            <button type="submit" class="btn-primary btn-submit">Yozilish</button>
+            <p class="form-status" id="formStatus" aria-live="polite"></p>
+          </form>
+        </div>
+
+        <div class="card-box address-box">
+          <div>
+            <h2 class="box-title">Bizning manzil</h2>
+
+            <div class="address-item">
+              <span class="address-label">Manzil</span>
+              <p>Farg'ona sh., Al-Farg'oniy ko'chasi, 12</p>
+            </div>
+
+            <div class="address-item">
+              <span class="address-label">Telefon</span>
+              <p><a href="tel:+998900000000">+998 90 000 00 00</a></p>
+            </div>
+          </div>
+
+          <div class="map-placeholder">
+            <span>Xarita</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 5. FOOTER -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <h3>Burgut Fitnes</h3>
+        <p>Zamonaviy sport zal • Farg'ona</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Aloqa</h4>
+        <p>Farg'ona sh., Al-Farg'oniy ko'chasi, 12</p>
+        <p>+998 90 000 00 00</p>
+        <p>Har kuni 06:00–23:00</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Sahifalar</h4>
+        <a href="index.html">Bosh sahifa</a>
+        <a href="narxlar.html">Abonementlar</a>
+        <a href="jadval.html">Murabbiylar va jadval</a>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>© 2026 Burgut Fitnes. Barcha huquqlar himoyalangan.</p>
+    </div>
+  </footer>
+
+  <script>
+    const trialForm = document.getElementById('trialForm');
+    const formStatus = document.getElementById('formStatus');
+
+    trialForm.addEventListener('submit', function (event) {
+      event.preventDefault();
+      const nameValue = document.getElementById('name').value.trim();
+      formStatus.textContent = nameValue + ", arizangiz qabul qilindi! Tez orada bog'lanamiz.";
+      trialForm.reset();
+    });
+  </script>
+
+</body>
+</html>

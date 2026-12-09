@@ -1,0 +1,477 @@
+/* =========================================================
+   Burgut Fitnes — umumiy uslub (style.css)
+   Ranglar va shrift Figma'dagi "0 · Umumiy" freymidan olingan.
+   Bu faylni 3 o'quvchi ham ishlatadi — o'zgaruvchilarni o'zgartirmang!
+   ========================================================= */
+
+:root {
+  /* Ranglar */
+  --asosiy: #F25418;   /* to'q sariq — tugmalar, urg'u */
+  --toq: #14161C;      /* qora fon — statistika, footer */
+  --och: #FFF3EC;      /* och shaftoli fon — hero, nishonlar */
+  --matn: #14161C;     /* asosiy matn rangi */
+  --kulrang: #5F6573;  /* ikkinchi darajali matn */
+  --chegara: #E9E1DB;  /* kartochka chegaralari */
+  --oq: #FFFFFF;
+
+  /* Burchaklar (12–24px) */
+  --radius-sm: 8px;
+  --radius: 16px;
+  --radius-lg: 24px;
+
+  /* Kontent kengligi */
+  --konteyner: 1200px;
+}
+
+/* ---------- Asosiy sozlamalar ---------- */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Inter", Arial, sans-serif;
+  font-size: 18px;
+  line-height: 1.6;
+  color: var(--matn);
+  background: var(--oq);
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+ul {
+  list-style: none;
+}
+
+.konteyner {
+  max-width: var(--konteyner);
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* ---------- Sarlavhalar ---------- */
+h1 {
+  font-size: 54px;
+  font-weight: 700;
+  line-height: 1.15;
+}
+
+h2 {
+  font-size: 36px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+h3 {
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.bolim {
+  padding: 96px 0;
+}
+
+.bolim-sarlavha {
+  margin-bottom: 32px;
+}
+
+.bolim-sarlavha p {
+  color: var(--kulrang);
+  font-size: 16px;
+  margin-top: 8px;
+}
+
+/* ---------- Tugmalar ---------- */
+.tugma {
+  display: inline-block;
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 600;
+  padding: 12px 22px;
+  border-radius: var(--radius-sm);
+  border: 1.5px solid var(--asosiy);
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s, transform 0.2s;
+}
+
+.tugma:hover {
+  transform: translateY(-2px);
+}
+
+.tugma:focus-visible {
+  outline: 3px solid var(--toq);
+  outline-offset: 2px;
+}
+
+/* Asosiy tugma — to'q sariq fon */
+.tugma-asosiy {
+  background: var(--asosiy);
+  color: var(--oq);
+}
+
+.tugma-asosiy:hover {
+  background: #d9440f;
+  border-color: #d9440f;
+}
+
+/* Ikkinchi darajali tugma — oq fon, to'q sariq chegara */
+.tugma-ikkinchi {
+  background: var(--oq);
+  color: var(--asosiy);
+}
+
+.tugma-ikkinchi:hover {
+  background: var(--och);
+}
+
+/* ---------- RASM o'rni (rasm qo'yilguncha) ---------- */
+.rasm-joyi {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  background: var(--och);
+  border: 2px dashed var(--chegara);
+  border-radius: var(--radius-lg);
+  color: var(--kulrang);
+  font-size: 14px;
+  overflow: hidden;
+}
+
+.rasm-joyi img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* =========================================================
+   HEADER (barcha sahifalarda bir xil)
+   ========================================================= */
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: var(--oq);
+  border-bottom: 1px solid var(--chegara);
+}
+
+.header .konteyner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  min-height: 72px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.logo-belgi {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: var(--asosiy);
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+
+.nav-havolalar {
+  display: flex;
+  gap: 32px;
+}
+
+.nav-havolalar a {
+  font-size: 15px;
+  color: var(--kulrang);
+  transition: color 0.2s;
+}
+
+.nav-havolalar a:hover,
+.nav-havolalar a.faol {
+  color: var(--asosiy);
+}
+
+/* =========================================================
+   FOOTER (barcha sahifalarda bir xil)
+   ========================================================= */
+.footer {
+  background: var(--toq);
+  color: #B9BDC7;
+  padding: 48px 0 32px;
+  font-size: 14px;
+}
+
+.footer-qatorlar {
+  display: grid;
+  grid-template-columns: 2fr 2fr 1fr;
+  gap: 32px;
+}
+
+.footer-nomi {
+  color: var(--oq);
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.footer h4 {
+  color: var(--oq);
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.footer li {
+  margin-bottom: 6px;
+}
+
+.footer a:hover {
+  color: var(--asosiy);
+}
+
+.footer-pastki {
+  margin-top: 40px;
+  font-size: 12px;
+  color: #7C8190;
+}
+
+/* =========================================================
+   KARTOCHKA (komponent: raqam + nom + izoh)
+   ========================================================= */
+.kartochka {
+  background: var(--oq);
+  border: 1px solid var(--chegara);
+  border-radius: var(--radius);
+  padding: 24px;
+  transition: box-shadow 0.2s, transform 0.2s;
+}
+
+.kartochka:hover {
+  box-shadow: 0 12px 32px rgba(20, 22, 28, 0.08);
+  transform: translateY(-4px);
+}
+
+.kartochka-raqam {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: var(--radius-sm);
+  background: var(--och);
+  color: var(--asosiy);
+  font-size: 15px;
+  font-weight: 700;
+  margin-bottom: 16px;
+}
+
+.kartochka h3 {
+  margin-bottom: 8px;
+}
+
+.kartochka p {
+  font-size: 15px;
+  color: var(--kulrang);
+}
+
+/* =========================================================
+   BOSH SAHIFA (index.html) — 1-o'quvchi
+   ========================================================= */
+
+/* Hero */
+.hero {
+  background: var(--och);
+  padding: 64px 0;
+}
+
+.hero .konteyner {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 48px;
+}
+
+.hero-belgi {
+  display: block;
+  color: var(--asosiy);
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+
+.hero h1 {
+  margin-bottom: 16px;
+}
+
+.hero p {
+  color: var(--kulrang);
+  max-width: 480px;
+  margin-bottom: 32px;
+}
+
+.hero-tugmalar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.hero .rasm-joyi {
+  height: 440px;
+  background: var(--oq);
+}
+
+/* "Nega aynan biz?" — 3 ta kartochka */
+.kartochkalar {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+/* Statistika */
+.statistika {
+  background: var(--toq);
+  color: var(--oq);
+  padding: 56px 0;
+}
+
+.statistika .konteyner {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.stat-son {
+  font-size: 40px;
+  font-weight: 700;
+  color: var(--asosiy);
+  line-height: 1.2;
+}
+
+.stat-izoh {
+  font-size: 15px;
+  color: #B9BDC7;
+}
+
+/* "Birinchi mashg'ulot — bepul" banneri */
+.taklif {
+  padding: 32px 0 64px;
+}
+
+.taklif-banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  background: var(--asosiy);
+  color: var(--oq);
+  border-radius: var(--radius-lg);
+  padding: 40px 48px;
+}
+
+.taklif-banner h2 {
+  font-size: 30px;
+  margin-bottom: 4px;
+}
+
+.taklif-banner p {
+  font-size: 16px;
+  opacity: 0.9;
+}
+
+.taklif-banner .tugma {
+  background: var(--oq);
+  color: var(--asosiy);
+  border-color: var(--oq);
+  white-space: nowrap;
+}
+
+/* =========================================================
+   MOBIL (telefon va planshet)
+   ========================================================= */
+@media (max-width: 900px) {
+  h1 {
+    font-size: 40px;
+  }
+
+  h2 {
+    font-size: 28px;
+  }
+
+  .bolim {
+    padding: 64px 0;
+  }
+
+  .hero .konteyner,
+  .kartochkalar,
+  .statistika .konteyner,
+  .footer-qatorlar {
+    grid-template-columns: 1fr;
+  }
+
+  .hero .rasm-joyi {
+    height: 280px;
+  }
+
+  .taklif-banner {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 32px 24px;
+  }
+}
+
+@media (max-width: 760px) {
+  .header .konteyner {
+    flex-wrap: wrap;
+    padding-top: 12px;
+    padding-bottom: 12px;
+  }
+
+  .nav {
+    width: 100%;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 12px;
+  }
+
+  .nav-havolalar {
+    flex-wrap: wrap;
+    gap: 8px 20px;
+  }
+
+  .nav .tugma {
+    text-align: center;
+  }
+
+  body {
+    font-size: 16px;
+  }
+
+  h1 {
+    font-size: 34px;
+  }
+}
